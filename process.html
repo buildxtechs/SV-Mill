@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <meta name="darkreader-lock">
     <title>Milling Process - SV Modern Mill</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=7">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="navbar" id="site-navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo" aria-label="SV Enterprises Home">
-                <img src="./images/logo.png" alt="SV Enterprises" class="logo-img" width="140" height="48">
+            <a href="index.html" class="logo" aria-label="SV Modern Mill Home">
+                <img src="./images/sv-modern-mill-logo.jpg" alt="SV Modern Mill - Pure Grains, Modern Processing" class="logo-img" width="160" height="46">
             </a>
 
             <nav class="nav-links" id="nav-links">
@@ -40,6 +42,36 @@
     </section>
 
     <section style="background: var(--white);">
+        <div class="mill-pipeline animate-on-scroll" id="mill-pipeline">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
+                <div>
+                    <h2 style="font-size: 28px;">Interactive Mill Pipeline</h2>
+                    <p style="color: var(--text-muted); font-size: 14px;">Click any stage to inspect live milling parameters or start the guided tour.</p>
+                </div>
+                <button type="button" class="btn btn-secondary" id="pipeline-tour-btn" style="padding: 10px 18px; font-size: 14px;">▶ Auto-Tour Mill</button>
+            </div>
+            <div class="pipeline-steps" role="tablist" aria-label="Rice milling stages">
+                <button type="button" class="pipeline-step-btn active" role="tab" aria-selected="true"><span class="step-icon">🌾</span><span class="step-label">1. Pre-Clean</span></button>
+                <button type="button" class="pipeline-step-btn" role="tab" aria-selected="false"><span class="step-icon">♨️</span><span class="step-label">2. Parboil &amp; Dry</span></button>
+                <button type="button" class="pipeline-step-btn" role="tab" aria-selected="false"><span class="step-icon">⚙️</span><span class="step-label">3. Mill &amp; Polish</span></button>
+                <button type="button" class="pipeline-step-btn" role="tab" aria-selected="false"><span class="step-icon">🔬</span><span class="step-label">4. Optical Sortex</span></button>
+                <button type="button" class="pipeline-step-btn" role="tab" aria-selected="false"><span class="step-icon">📦</span><span class="step-label">5. Bagging</span></button>
+            </div>
+            <div class="pipeline-detail" role="tabpanel">
+                <div>
+                    <h3 id="pipeline-title" style="font-size: 22px; margin-bottom: 8px;">1. Pre-Cleaning &amp; Destoning</h3>
+                    <p id="pipeline-desc" style="color: var(--text-muted); font-size: 15px;"></p>
+                </div>
+                <div class="pipeline-telemetry">
+                    <div class="telemetry-chip"><span id="p-m1-label">Foreign Matter</span><strong id="p-m1-val">&lt; 0.05%</strong></div>
+                    <div class="telemetry-chip"><span id="p-m2-label">Air Aspiration</span><strong id="p-m2-val">Dual-Stage</strong></div>
+                </div>
+            </div>
+            <div style="margin-top: 22px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); max-width: 680px; margin-left: auto; margin-right: auto; box-shadow: var(--shadow);">
+                <img src="./images/milling-process.gif" alt="Live Automated Paddy and Rice Milling Machinery" style="width: 100%; height: auto; display: block;">
+            </div>
+        </div>
+
         <div class="timeline">
             <div class="timeline-item left animate-on-scroll">
                 <div class="timeline-content">
@@ -77,8 +109,8 @@
     <footer>
         <div class="footer-container">
             <div>
-                <h3>SV Enterprises</h3>
-                <p style="color: #bbb; font-size: 14px;">Delivering premium quality and unmatched service across Milling, Hospitality, and Logistics.</p>
+                <h3>SV Modern Mill</h3>
+                <p style="color: #E5DEC9; font-size: 14px;">Pure Grains • Modern Processing. From Farm to Family – Quality in Every Grain.</p>
             </div>
             <div class="footer-links">
                 <h3>Quick Links</h3>
@@ -91,11 +123,11 @@
             <div>
                 <h3>Contact</h3>
                 <p style="color: #bbb; font-size: 14px; margin-bottom: 10px;">📍 Pudupet road, Chengam, Thokkavadi, Tamil Nadu 606701</p>
-                <p style="color: #bbb; font-size: 14px;">📞 +91 98765 43210</p>
+                <p style="color: #bbb; font-size: 14px;">📞 +91 94432 64420</p>
             </div>
         </div>
         <div class="footer-bottom"><p>&copy; 2026 SV Enterprises. All rights reserved.</p></div>
     </footer>
-    <script src="main.js?v=2"></script>
+    <script src="main.js?v=4"></script>
 </body>
 </html>

@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SV Enterprises - Modern Mill</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <meta name="color-scheme" content="light">
+    <meta name="darkreader-lock">
+    <title>SV Modern Mill — Pure Grains • Modern Processing</title>
+    <link rel="stylesheet" href="style.css?v=7">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="navbar" id="site-navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo" aria-label="SV Enterprises Home">
-                <img src="./images/logo.png" alt="SV Enterprises" class="logo-img" width="140" height="48">
+            <a href="index.html" class="logo" aria-label="SV Modern Mill Home">
+                <img src="./images/sv-modern-mill-logo.jpg" alt="SV Modern Mill - Pure Grains, Modern Processing" class="logo-img" width="160" height="46">
             </a>
 
             <nav class="nav-links" id="nav-links">
@@ -35,15 +37,19 @@
     </header>
 
     <div class="marquee-container">
-        <div class="marquee-content">
-            ⭐ 100% Automated Optical Sorting ⭐ Premium Export Quality Rice ⭐ Direct from Farmers ⭐ Wholesale Enquiries Open for 2026 ⭐ Contact us at +91 98765 43210 ⭐
+        <div class="marquee-track">
+            <div class="marquee-content">
+                ⭐ SV MODERN MILL • PURE GRAINS • MODERN PROCESSING ⭐ From Farm to Family – Quality in Every Grain. ⭐ 100% Automated Optical Sortex ⭐ Wholesale Enquiries: +91 94432 64420 ⭐
+            </div>
         </div>
     </div>
 
     <section class="hero">
         <div class="hero-content animate-on-scroll">
-            <h1 style="font-size: 50px;">A Legacy of <span>Quality</span> & Trust</h1>
-            <p style="font-size: 18px; margin-top: 15px;">Welcome to SV Enterprises. From state-of-the-art rice milling to premium residency and robust transport logistics, we deliver excellence across all our ventures.</p>
+            <span class="hero-brand-pill">SV Modern Mill • Pure Grains • Modern Processing</span>
+            <h1 style="font-size: 50px;">Quality You Can <span>Trust</span></h1>
+            <p class="hero-tagline">&ldquo;From Farm to Family – Quality in Every Grain.&rdquo;</p>
+            <p style="font-size: 17px; margin-top: 12px;">Natural and authentic rice varieties, modern automated manufacturing, and reliable wholesale supply direct from farmers to your table.</p>
             <div class="hero-stats">
                 <div><h3 style="font-size: 30px;"><span class="counter" data-target="50">0</span>+</h3><p>Years Legacy</p></div>
                 <div><h3 style="font-size: 30px;"><span class="counter" data-target="100">0</span>%</h3><p>Automated Sortex</p></div>
@@ -51,8 +57,119 @@
             </div>
             <a href="about.html" class="btn btn-primary">Discover Our Legacy</a>
         </div>
-        <div class="hero-image animate-on-scroll">
-            <img src="./images/about-us.jpg" alt="SV Enterprises Facilities">
+    </section>
+
+    <section class="journey-section">
+        <div class="section-header center animate-on-scroll">
+            <div>
+                <h2>From Our Mill To Your Kitchen</h2>
+                <p style="color: var(--text-muted); margin-top: 10px; font-size: 18px;">Explore how every bag travels from order confirmation to your doorstep.</p>
+            </div>
+        </div>
+        <div class="journey-illustrator animate-on-scroll" id="journey-illustrator">
+            <div class="journey-header-row">
+                <div>
+                    <h3 style="font-size: 22px;">Order → Pack → Travel → Reached You</h3>
+                    <p style="color: var(--text-muted); font-size: 14px;">Live automated delivery flow — click any step to inspect a stage.</p>
+                </div>
+            </div>
+
+            <div class="journey-stepper" role="tablist" aria-label="Order to delivery journey">
+                <div class="journey-progress-track" aria-hidden="true">
+                    <div class="journey-progress-fill" id="journey-progress-fill"></div>
+                </div>
+                <button type="button" class="journey-step-btn active" role="tab" aria-selected="true">
+                    <span class="journey-dot">📝</span>
+                    <span class="journey-step-name">1. Order</span>
+                </button>
+                <button type="button" class="journey-step-btn" role="tab" aria-selected="false">
+                    <span class="journey-dot">📦</span>
+                    <span class="journey-step-name">2. Pack</span>
+                </button>
+                <button type="button" class="journey-step-btn" role="tab" aria-selected="false">
+                    <span class="journey-dot">🚛</span>
+                    <span class="journey-step-name">3. Travel</span>
+                </button>
+                <button type="button" class="journey-step-btn" role="tab" aria-selected="false">
+                    <span class="journey-dot">🍚</span>
+                    <span class="journey-step-name">4. Reached You</span>
+                </button>
+            </div>
+
+            <div class="journey-stage-box">
+                <div class="journey-canvas">
+                    <!-- Scene 1: Order -->
+                    <div class="journey-scene active">
+                        <svg viewBox="0 0 320 170" width="100%" style="max-width: 320px;" role="img" aria-label="Order placed illustration">
+                            <circle class="pulse-ring" cx="160" cy="85" r="58" fill="none" stroke="#2e5c31" stroke-width="3" opacity="0.35"/>
+                            <rect x="108" y="24" width="104" height="122" rx="14" fill="#f0f7f1" stroke="#2e5c31" stroke-width="3"/>
+                            <rect x="124" y="44" width="72" height="14" rx="4" fill="#d4af37"/>
+                            <rect x="124" y="68" width="54" height="10" rx="4" fill="#9ca3af"/>
+                            <rect x="124" y="86" width="66" height="10" rx="4" fill="#9ca3af"/>
+                            <circle cx="160" cy="120" r="16" fill="#25D366"/>
+                            <path d="M153 120 l5 5 l10 -10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <!-- Scene 2: Pack -->
+                    <div class="journey-scene">
+                        <svg viewBox="0 0 320 170" width="100%" style="max-width: 320px;" role="img" aria-label="Automated rice bag packing illustration">
+                            <path d="M128 16 L192 16 L176 48 L144 48 Z" fill="#6b7280"/>
+                            <g class="bag-bob">
+                                <rect x="115" y="58" width="90" height="92" rx="12" fill="#fde047" stroke="#2e5c31" stroke-width="3"/>
+                                <text x="160" y="96" text-anchor="middle" fill="#1f2937" font-size="13" font-weight="800">SV MILL</text>
+                                <text x="160" y="116" text-anchor="middle" fill="#2e5c31" font-size="12" font-weight="800">SORTEX 25KG</text>
+                                <rect x="132" y="128" width="56" height="8" rx="4" fill="#16a34a"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <!-- Scene 3: Travel -->
+                    <div class="journey-scene">
+                        <svg viewBox="0 0 320 170" width="100%" style="max-width: 320px;" role="img" aria-label="SV Transports lorry travelling illustration">
+                            <line x1="16" y1="142" x2="304" y2="142" stroke="#374151" stroke-width="8" stroke-linecap="round"/>
+                            <line class="road-dash" x1="20" y1="142" x2="300" y2="142" stroke="#fde047" stroke-width="2.5" stroke-dasharray="14 14"/>
+                            <g class="truck-drive">
+                                <rect x="48" y="54" width="142" height="68" rx="8" fill="#2e5c31"/>
+                                <text x="119" y="88" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">SV TRANSPORTS</text>
+                                <text x="119" y="106" text-anchor="middle" fill="#d1fae5" font-size="10" font-weight="700">FRESH RICE DISPATCH</text>
+                                <path d="M192 72 L242 72 L262 96 L262 122 L192 122 Z" fill="#d4af37"/>
+                                <rect x="202" y="80" width="32" height="20" rx="3" fill="#fffdf7"/>
+                                <circle cx="88" cy="126" r="15" fill="#111827" stroke="#9ca3af" stroke-width="4"/>
+                                <circle cx="232" cy="126" r="15" fill="#111827" stroke="#9ca3af" stroke-width="4"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <!-- Scene 4: Reached You -->
+                    <div class="journey-scene">
+                        <svg viewBox="0 0 320 170" width="100%" style="max-width: 320px;" role="img" aria-label="Fresh rice reached your kitchen illustration">
+                            <path class="steam-wisp" d="M132 54 Q124 40 134 28" stroke="#9ca3af" stroke-width="3" fill="none" stroke-linecap="round"/>
+                            <path class="steam-wisp" d="M160 50 Q152 34 162 20" stroke="#9ca3af" stroke-width="3" fill="none" stroke-linecap="round" style="animation-delay: 0.4s;"/>
+                            <path class="steam-wisp" d="M188 54 Q180 40 190 28" stroke="#9ca3af" stroke-width="3" fill="none" stroke-linecap="round" style="animation-delay: 0.8s;"/>
+                            <ellipse cx="160" cy="82" rx="64" ry="18" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+                            <path d="M96 82 Q160 152 224 82 Z" fill="#2e5c31"/>
+                            <circle cx="242" cy="48" r="18" fill="#25D366"/>
+                            <path d="M234 48 l6 6 l11 -11" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <h4 id="journey-caption-title" style="font-size: 22px; color: var(--primary-color); margin-bottom: 10px;">1. Order — Instant Wholesale &amp; Retail Booking</h4>
+                    <p id="journey-caption-desc" style="color: var(--text-muted); font-size: 15px; margin-bottom: 18px;"></p>
+                    <a href="products.html" class="btn btn-primary">Explore Rice Bags</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-header animate-on-scroll" style="flex-wrap: wrap; gap: 16px;">
+            <div>
+                <h2>Our Signature Rice Bags</h2>
+                <p style="color: var(--text-muted); margin-top: 8px;">Authentic SV Modern Rice Mill packs — click any bag to inspect full artwork &amp; specs.</p>
+            </div>
+            <a href="products.html" class="btn btn-primary">Full Catalog &amp; Bulk Calculator</a>
+        </div>
+        <div class="product-grid" id="featured-bags-grid">
+            <!-- Rendered via JS -->
         </div>
     </section>
 
@@ -86,11 +203,19 @@
         <div class="section-header center animate-on-scroll">
             <h2>Our Core Ventures</h2>
         </div>
-        <div style="display: grid; grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
-            <div class="card-featured animate-on-scroll" style="text-align: center;">
-                <h3 style="font-size: 28px; margin-bottom: 15px;">🌾 SV Modern Mill</h3>
-                <p>Equipped with imported sortex technology, we process and supply premium Basmati, Sona Masuri, and Raw rice directly from farmers to your table, ensuring zero adulteration.</p>
-                <a href="products.html" class="btn btn-primary" style="margin-top: 20px;">View Rice Products</a>
+        <div style="display: grid; grid-template-columns: 1fr; max-width: 1000px; margin: 0 auto; gap: 28px;">
+            <div class="animate-on-scroll" style="border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); border: 2px solid var(--border-color);">
+                <img src="./images/sv-mill-showcase.jpg" alt="SV Modern Mill — Pure Rice. Better Tomorrow." style="width: 100%; height: auto; display: block;">
+            </div>
+            <div class="card-featured animate-on-scroll grid-2" style="gap: 32px; text-align: left;">
+                <div style="border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); border: 2px solid var(--border-color);">
+                    <img src="./images/milling-process.gif" alt="Automated Paddy &amp; Rice Milling Chute in Action" style="width: 100%; height: auto; display: block;">
+                </div>
+                <div>
+                    <h3 style="font-size: 28px; margin-bottom: 15px;">🌾 SV Modern Mill</h3>
+                    <p>Equipped with imported sortex technology, we process and supply premium Rajabogam, Thidam, Basmati, and Raw rice directly from farmers to your table, ensuring zero adulteration.</p>
+                    <a href="products.html" class="btn btn-primary" style="margin-top: 20px;">View Rice Products</a>
+                </div>
             </div>
         </div>
     </section>
@@ -98,8 +223,8 @@
     <footer>
         <div class="footer-container">
             <div>
-                <h3>SV Enterprises</h3>
-                <p style="color: #bbb; font-size: 14px;">Delivering premium quality and unmatched service across Milling, Hospitality, and Logistics.</p>
+                <h3>SV Modern Mill</h3>
+                <p style="color: #E5DEC9; font-size: 14px;">Pure Grains • Modern Processing. From Farm to Family – Quality in Every Grain.</p>
             </div>
             <div class="footer-links">
                 <h3>Quick Links</h3>
@@ -120,13 +245,13 @@
             <div>
                 <h3>Contact</h3>
                 <p style="color: #bbb; font-size: 14px; margin-bottom: 10px;">📍 Pudupet road, Chengam, Thokkavadi, Tamil Nadu 606701</p>
-                <p style="color: #bbb; font-size: 14px;">📞 +91 98765 43210</p>
+                <p style="color: #bbb; font-size: 14px;">📞 +91 94432 64420</p>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 SV Enterprises. All rights reserved.</p>
         </div>
     </footer>
-    <script src="main.js?v=2"></script>
+    <script src="main.js?v=4"></script>
 </body>
 </html>

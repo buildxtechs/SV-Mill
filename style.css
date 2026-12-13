@@ -22,7 +22,8 @@
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Outfit', sans-serif; background-color: var(--bg-color); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+html { overflow-x: clip; }
+body { font-family: 'Outfit', sans-serif; background-color: var(--bg-color); color: var(--text-dark); line-height: 1.6; overflow-x: clip; }
 h1, h2, h3 { font-weight: 800; color: var(--primary-color); }
 a { text-decoration: none; color: inherit; transition: var(--transition); }
 
@@ -326,13 +327,13 @@ section { padding: 80px 5%; }
 .hero {
     display: flex;
     align-items: center;
-    min-height: 85vh;
-    background: linear-gradient(100deg, rgba(22, 56, 32, 0.84) 0%, rgba(23, 77, 43, 0.56) 55%, rgba(22, 56, 32, 0.28) 100%), url('./images/paddy-hero.jpg') center/cover no-repeat;
+    min-height: 82vh;
+    background: linear-gradient(100deg, rgba(22, 56, 32, 0.86) 0%, rgba(23, 77, 43, 0.58) 55%, rgba(22, 56, 32, 0.28) 100%), url('./images/paddy-hero.jpg') center/cover no-repeat;
     position: relative;
     color: var(--bg-color);
 }
 .hero-content { flex: 1; max-width: 650px; z-index: 2; }
-.hero h1 { font-size: 64px; line-height: 1.1; margin: 20px 0; color: var(--white); text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35); }
+.hero h1 { font-size: clamp(2.1rem, 5.2vw, 3.5rem); line-height: 1.12; margin: 16px 0; color: var(--white); text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35); }
 .hero h1 span { color: var(--secondary-color); }
 .hero p { color: #F5EBD2; }
 .hero-stats { display: flex; gap: 40px; margin: 40px 0; flex-wrap: wrap; }
@@ -379,7 +380,7 @@ section { padding: 80px 5%; }
 .filter-btn { padding: 8px 20px; border-radius: 20px; border: 1px solid var(--border-color); background: var(--white); cursor: pointer; transition: var(--transition); font-weight: 600; }
 .filter-btn:hover, .filter-btn.active { background: var(--primary-color); color: var(--white); border-color: var(--primary-color); }
 
-.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 28px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr)); gap: 24px; }
 .product-card {
     background: var(--white);
     border-radius: var(--border-radius);
@@ -1254,4 +1255,65 @@ dialog.bag-modal::backdrop {
         left: 10%;
         right: 10%;
     }
+}
+
+@media (max-width: 768px) {
+    section { padding: 48px 5%; }
+    .section-header { margin-bottom: 28px; }
+    .section-header h2 { font-size: clamp(1.55rem, 5vw, 2.1rem); }
+    .grid-2, .contact-container { gap: 28px; }
+
+    .hero {
+        min-height: auto;
+        padding: 56px 5% 60px;
+        background: linear-gradient(180deg, rgba(22, 56, 32, 0.88) 0%, rgba(23, 77, 43, 0.72) 100%), url('./images/paddy-hero.jpg') center/cover no-repeat;
+    }
+    .hero-brand-pill { font-size: 11px; letter-spacing: 1px; padding: 5px 12px; }
+    .hero-tagline { font-size: 17px; }
+    .hero-stats { gap: 18px 28px; margin: 24px 0 28px; }
+    .hero-stats h3 { font-size: 26px !important; }
+
+    .page-hero { min-height: 26vh; padding: 44px 5%; }
+    .page-hero h1 { font-size: clamp(1.85rem, 6vw, 2.5rem); }
+    .page-hero p { font-size: 15px; }
+
+    .card-featured { padding: 24px 18px; }
+    .feature-box { padding: 28px 18px; }
+
+    .mill-pipeline { padding: 20px 16px; margin-bottom: 36px; }
+    .pipeline-steps { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .pipeline-steps .pipeline-step-btn:last-child { grid-column: 1 / -1; }
+    .pipeline-detail { padding: 18px 16px; gap: 16px; }
+    .pipeline-telemetry { grid-template-columns: 1fr; }
+
+    .bulk-calc { padding: 22px 16px; margin-top: 36px; }
+    .bulk-results { grid-template-columns: 1fr; }
+
+    .modal-body { padding: 20px 16px; gap: 16px; }
+    .modal-img-box img { max-height: 250px; }
+
+    footer { padding: 44px 5% 20px; margin-top: 40px; }
+    .footer-container { gap: 28px; }
+}
+
+@media (max-width: 576px) {
+    .btn { padding: 12px 20px; font-size: 15px; }
+    .marquee-container { font-size: 13px; padding: 8px 0; }
+
+    .journey-illustrator { padding: 20px 14px; }
+    .journey-stepper { gap: 6px; margin-bottom: 20px; }
+    .journey-dot { width: 40px; height: 40px; font-size: 17px; }
+    .journey-progress-track { top: 20px; left: 12%; right: 12%; }
+    .journey-step-name { font-size: 11px; text-align: center; }
+    .journey-stage-box { padding: 14px; gap: 16px; }
+    .journey-canvas { min-height: 175px; padding: 10px; }
+
+    .product-grid { gap: 18px; }
+    .product-card { padding: 16px; }
+    .product-img-wrap { height: 215px; }
+    .product-actions { gap: 8px; }
+    .btn-inspect, .product-actions .btn-whatsapp { padding: 10px 10px; font-size: 13px; }
+
+    .filters { gap: 8px; }
+    .filter-btn { padding: 7px 14px; font-size: 13px; }
 }

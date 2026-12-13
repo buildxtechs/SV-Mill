@@ -122,8 +122,8 @@ function createProductCardHTML(prod) {
             <div class="product-code">Code: ${prod.code} • ${prod.weight} Pack</div>
             <p class="product-features">${prod.highlights.join(' • ')}</p>
             <div class="product-actions">
-                <button type="button" class="btn btn-inspect" data-inspect-id="${prod.id}">Inspect Bag</button>
-                <button type="button" class="btn btn-whatsapp" onclick="enquireWhatsApp('${prod.code}', '${prod.name.replace(/'/g, "\\'")}')">Enquire</button>
+                <button type="button" class="btn btn-inspect" data-inspect-id="${prod.id}">🔍 Inspect Bag</button>
+                <button type="button" class="btn btn-whatsapp" onclick="enquireWhatsApp('${prod.code}', '${prod.name.replace(/'/g, "\\'")}')">💬 Enquire</button>
             </div>
         </article>
     `;
@@ -249,7 +249,7 @@ function openBagInspector(productId) {
                 <li><strong>FSSAI License:</strong> ${prod.fssai}</li>
                 <li><strong>Quality Process:</strong> ${prod.highlights.join(' • ')}</li>
             </ul>
-            <button type="button" class="btn btn-whatsapp" onclick="enquireWhatsApp('${prod.code}', '${prod.name.replace(/'/g, "\\'")}')">Order / Enquire on WhatsApp</button>
+            <button type="button" class="btn btn-whatsapp" onclick="enquireWhatsApp('${prod.code}', '${prod.name.replace(/'/g, "\\'")}')">💬 Order / Enquire on WhatsApp</button>
         </div>
     `;
     dialog.showModal();

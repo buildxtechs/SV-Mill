@@ -169,10 +169,21 @@ a { text-decoration: none; color: inherit; transition: var(--transition); }
 .nav-cta-desktop {
     padding: 10px 22px;
     font-size: 15px;
+    background: #DC2626;
+    color: var(--white);
+}
+.nav-cta-desktop:hover {
+    background: #B91C1C;
+    transform: translateY(-2px);
 }
 
 .nav-cta-mobile {
     display: none;
+    background: #DC2626;
+    color: var(--white);
+}
+.nav-cta-mobile:hover {
+    background: #B91C1C;
 }
 
 /* Hamburger Toggle Button */
